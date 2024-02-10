@@ -1,4 +1,4 @@
-Homepage Desktop view below:
+Homepage Desktop/Tablette/Mobile view below:
 
 ![Desktop view](https://i.imgur.com/uksHxtw.jpeg)
 
