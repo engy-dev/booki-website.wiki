@@ -1,3 +1,7 @@
 Homepage Desktop view below:
 
-[Booki.pdf](https://github.com/engy-dev/booki-website/files/14229937/Booki.pdf)
+![Desktop view](https://imgur.com/uksHxtw)
+
+![Tablette view](https://imgur.com/EDE4ljF)
+
+![Mobile view](https://imgur.com/dZFtPoT)
